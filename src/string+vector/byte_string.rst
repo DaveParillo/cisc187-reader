@@ -49,15 +49,14 @@ In memory, ``howdy`` is automatically transformed into:
         fontname = "Courier"
         fontsize = 14
         shape = "record"
-        style=filled
-        fillcolor=lightblue
      ]
      arr [
+        style=filled
+        fillcolor=lightblue
         label = "{'h'|'i'|' '|'t'|'h'|'e'|'r'|'e'|'!'|'\\0'}";
      ]
      idx [ 
-        color = white;
-        fillcolor=white;
+        color=transparent
         label = "{howdy[0]|howdy[1]|howdy[2]|howdy[3]|howdy[4]|howdy[5]|howdy[6]|howdy[7]|howdy[8]|howdy[9]}";
      ]
 

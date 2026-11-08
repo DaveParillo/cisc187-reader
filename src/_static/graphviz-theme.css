@@ -1,0 +1,10 @@
+/* Embedded SVG images use their embedding element's color scheme. */
+tb-graph .tb-graph__diagram {
+    background: transparent;
+}
+
+@media print {
+    object.graphviz, img.graphviz, img.tb-graph__diagram {
+        color-scheme: light;
+    }
+}

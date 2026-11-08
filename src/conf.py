@@ -6,6 +6,7 @@ import tomllib
 from pathlib import Path
 
 sys.path.insert(0, os.path.abspath('./_extensions'))
+sys.path.insert(0, str(Path(__file__).resolve().parent / '_ext'))
 
 
 def project_version() -> str:
@@ -66,9 +67,11 @@ extensions = [
     'cppreference',
     'cpp_admonitions',
     'sphinx_touchbook',
+    'graphviz_theme',
 ]
 
 graphviz_output_format = 'svg'
+graphviz_dot_args = ['-Gbgcolor=transparent']
 
 plot_include_source = False
 plot_html_show_source_link = False

@@ -131,25 +131,26 @@ A container capable of storing 4 integers is created:
         fontname = "Courier"
         fontsize = 14
         shape = "record"
-        style=filled
-        fillcolor=lightblue
      ]
      names [ 
-        color = white;
-        fillcolor=white;
-        label = "{size: | <f0> data: }";
+        color = transparent
+        label = "{size: | <f0> data: }"
      ]
      struct [
-        label = "{4 | <f0> }";
+        style=filled
+        fillcolor=lightblue
+        label = "{4 | <f0> }"
      ]
-     node [shape=record, color=black, fontcolor=black, fillcolor=white, width=3.75, fixedsize=true];
-     labels [label="<f0> | <f4> size", color=white];
-     values [label="<f0> v[0] | <f1> v[1] | <f2> v[2] | <f3> v[3]", 
-             color=black, fillcolor=lightblue, style=filled];
-     edge [color=black];
-     struct:f0:s -> values:f0;
-     labels:f4 -> values:f3;
-     {rank=same; struct,labels};
+     node [shape=record, width=3.75, fixedsize=true]
+     labels [label="<f0> | <f4> size", color=transparent]
+     values [
+        style=filled
+        fillcolor=lightblue
+        label="<f0> v[0] | <f1> v[1] | <f2> v[2] | <f3> v[3]"
+     ]
+     struct:f0:s -> values:f0
+     labels:f4 -> values:f3
+     {rank=same; struct,labels}
    }
 
 Although the ``vector`` object is initialized, its contents are not.
@@ -380,25 +381,26 @@ Given an vector of 3 int's:
         fontname = "Courier"
         fontsize = 14
         shape = "record"
-        style=filled
-        fillcolor=lightblue
      ]
      names [ 
-        color = white;
-        fillcolor=white;
-        label = "{size: | <f0> data: }";
+        color = transparent
+        label = "{size: | <f0> data: }"
      ]
      struct [
-        label = "{3 | <f0> }";
+        style=filled
+        fillcolor=lightblue
+        label = "{3 | <f0> }"
      ]
-     node [shape=record, color=black, fontcolor=black, fillcolor=white, width=3.75, fixedsize=true];
-     labels [label="<f0> | <f2> size", color=white];
-     values [label="<f0> v[0]\n= 10 | <f1> v[1]\n= 20 | <f2> v[2]\n= 30", 
-             color=black, fillcolor=lightblue, style=filled];
-     edge [color=black];
-     struct:f0:s -> values:f0;
-     labels:f2 -> values:f2;
-     {rank=same; struct,labels};
+     node [shape=record, width=3.75, fixedsize=true]
+     labels [label="<f0> | <f4> size", color=transparent]
+     values [
+        style=filled
+        fillcolor=lightblue
+        label="<f0> v[0]\n= 10 | <f1> v[1]\n= 20 | <f2> v[2]\n= 30"
+     ]
+     struct:f0:s -> values:f0
+     labels:f4 -> values:f2
+     {rank=same; struct,labels}
    }
 
 .. code-block:: cpp
@@ -414,25 +416,26 @@ Appends the value 40 to the end of the vector.
         fontname = "Courier"
         fontsize = 14
         shape = "record"
-        style=filled
-        fillcolor=lightblue
      ]
      names [ 
-        color = white;
-        fillcolor=white;
-        label = "{size: | <f0> data: }";
+        color = transparent
+        label = "{size: | <f0> data: }"
      ]
      struct [
-        label = "{4 | <f0> }";
+        style=filled
+        fillcolor=lightblue
+        label = "{4 | <f0> }"
      ]
-     node [shape=record, color=black, fontcolor=black, fillcolor=white, width=3.75, fixedsize=true];
-     labels [label="<f0> | <f4> size", color=white];
-     values [label="<f0> v[0]\n= 10 | <f1> v[1]\n= 20 | <f2> v[2]\n= 30 | <f3> v[3]\n= 40", 
-             color=black, fillcolor=lightblue, style=filled];
-     edge [color=black];
-     struct:f0:s -> values:f0;
-     labels:f4 -> values:f3;
-     {rank=same; struct,labels};
+     node [shape=record, width=3.75, fixedsize=true]
+     labels [label="<f0> | <f4> size", color=transparent]
+     values [
+        style=filled
+        fillcolor=lightblue
+        label="<f0> v[0]\n= 10 | <f1> v[1]\n= 20 | <f2> v[2]\n= 30 | <f3> v[3]\n= 40",
+     ]
+     struct:f0:s -> values:f0
+     labels:f4 -> values:f3
+     {rank=same; struct,labels}
    }
 
 
@@ -518,27 +521,29 @@ or just *capacity*.
         fontname = "Courier"
         fontsize = 14
         shape = "record"
-        style=filled
-        fillcolor=lightblue
      ]
      names [ 
-        color = white;
-        fillcolor=white;
-        label = "{size: | <f0> data: }";
+        color = transparent
+        label = "{size: | <f0> data: }"
      ]
      struct [
-        label = "{4 | <f0> }";
+        style=filled
+        fillcolor=lightblue
+        label = "{4 | <f0> }"
      ]
-     node [shape=record, color=black, fontcolor=black, fillcolor=white, width=3.75, fixedsize=true];
-     labels [label="<f0> | <f4> size | <f5> spare\ncapacity ", color=white];
-     values [label="<f0> v[0]\n= 1 | <f1> v[1]\n= 1 | <f2> v[2]\n= 1 | <f3> v[3]\n= 1 |     | <f5>   ", 
-             color=black, fillcolor=lightblue, style=filled];
-     edge [color=black];
-     struct:f0:s -> values:f0;
-     labels:f4 -> values:f3;
+     node [shape=record, width=3.75, fixedsize=true]
+     labels [label="<f0> | <f4> size | <f5> spare\ncapacity ", color=transparent];
+     values [
+        style=filled
+        fillcolor=lightblue
+        label="<f0> v[0]\n= 1 | <f1> v[1]\n= 1 | <f2> v[2]\n= 1 | <f3> v[3]\n= 1 |     | <f5>   "
+     ]
+     struct:f0:s -> values:f0
+     labels:f4 -> values:f3
      labels:f5 -> values:f5;
-     {rank=same; struct,labels};
+     {rank=same; struct,labels}
    }
+
 
 Managing the storage capacity in addition to the 
 vector data is one of the things that make vectors efficient.

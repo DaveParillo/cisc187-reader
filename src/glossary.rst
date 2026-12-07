@@ -2253,7 +2253,7 @@ Glossary
       The meaning of a program or piece of text.
 
    sentinel node
-       :term:`node` that doesn't contain data. Can be used in :term:`linked list` as the head and tail nodes.
+       A :term:`node` that doesn't contain data. Can be used in :term:`linked list` as the head and tail nodes.
    separate chaining
       In :term:`hashing`, a synonym for
       :term:`open hashing <open hash system>`

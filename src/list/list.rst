@@ -18,6 +18,10 @@ Each :term:`node` in a :term:`list` points to the next
 Each node is a separate object that exists to encapsulate a piece of data
 and to allow navigation to adjacent nodes.
 
+:term:`Sentinel nodes<sentinel node>` are used for the head and tail nodes. 
+This reduces the overall complexity by removing the need to make separate cases for deleting and inserting
+at the beginning or end of the list.
+
 .. graphviz::
    :alt: Linked list nodes
 
